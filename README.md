@@ -14,15 +14,15 @@ x install jsongrep
 
 ## Code insight
 
-Total: **8,000** lines of code across **29** files in the top 5 languages.
+Total: **8,039** lines of code across **31** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 6,664 | 771 | 815 | 17 |
+| Rust | 6,693 | 773 | 816 | 17 |
 | Css | 465 | 3 | 72 | 1 |
 | Tsx | 407 | 8 | 40 | 3 |
-| Toml | 165 | 178 | 28 | 7 |
-| Nix | 80 | 0 | 11 | 1 |
+| Toml | 169 | 178 | 28 | 9 |
+| Nix | 86 | 0 | 12 | 1 |
 
 ## Source
 
@@ -33,27 +33,27 @@ Total: **8,000** lines of code across **29** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.10.0` (2026-08-28)
-- **Last commit**: 2026-11-23
+- **Last commit**: 2026-11-30
 - **Assets in release**: 10
 
 ## Popularity
 
-- **Stars**: 678 · **Forks**: 14 · **Open issues**: 25 · **Contributors**: 6
+- **Stars**: 678 · **Forks**: 14 · **Open issues**: 25 · **Contributors**: 7
 
 ## Totals (cumulative)
 
-- **Releases**: 14 · **Merged PRs**: 39 · **Open PRs**: 2 · **Closed issues**: 22 · **Open issues**: 3 · **Commits**: 242
+- **Releases**: 14 · **Merged PRs**: 40 · **Open PRs**: 1 · **Closed issues**: 22 · **Open issues**: 3 · **Commits**: 247
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 0 | 1 | 2 | 0 | 2 | 1 |
-| last60d | 2026-09-30 | 0 | 1 | 2 | 0 | 2 | 1 |
-| 90d | 2026-08-31 | 0 | 1 | 2 | 0 | 2 | 3 |
-| last180d | 2026-06-02 | 1 | 25 | 2 | 4 | 2 | 61 |
-| 360d | 2025-12-04 | 10 | 38 | 2 | 22 | 3 | 179 |
-| last720d | 2024-12-09 | 14 | 39 | 2 | 22 | 3 | 242 |
+| 30d | 2026-10-31 | 0 | 2 | 1 | 0 | 2 | 6 |
+| last60d | 2026-10-01 | 0 | 2 | 1 | 0 | 2 | 6 |
+| 90d | 2026-09-01 | 0 | 2 | 1 | 0 | 2 | 8 |
+| last180d | 2026-06-03 | 1 | 26 | 1 | 4 | 2 | 66 |
+| 360d | 2025-12-05 | 10 | 39 | 1 | 22 | 3 | 184 |
+| last720d | 2024-12-10 | 14 | 40 | 1 | 22 | 3 | 247 |
 
 ## Release assets
 
@@ -79,4 +79,4 @@ Install metadata for jsongrep lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T07:25:28Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T09:54:03Z._
