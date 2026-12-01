@@ -14,11 +14,11 @@ x install jsongrep
 
 ## 代码洞察
 
-合计: **8,039** 行代码（覆盖前 5 种语言、共 **31** 个文件）。
+合计: **8,606** 行代码（覆盖前 5 种语言、共 **31** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Rust | 6,693 | 773 | 816 | 17 |
+| Rust | 7,260 | 793 | 856 | 17 |
 | Css | 465 | 3 | 72 | 1 |
 | Tsx | 407 | 8 | 40 | 3 |
 | Toml | 169 | 178 | 28 | 9 |
@@ -33,7 +33,7 @@ x install jsongrep
 ## 发布
 
 - **最新版本**: `v0.10.0` (2026-08-28)
-- **最近提交**: 2026-11-30
+- **最近提交**: 2026-12-01
 - **Release 含资产**: 10 个
 
 ## 流行度
@@ -42,18 +42,18 @@ x install jsongrep
 
 ## 累计统计
 
-- **发布数**: 14 · **已合并 PR**: 40 · **开放 PR**: 1 · **已关闭 issue**: 22 · **开放 issue**: 3 · **提交数**: 247
+- **发布数**: 14 · **已合并 PR**: 41 · **开放 PR**: 0 · **已关闭 issue**: 23 · **开放 issue**: 2 · **提交数**: 255
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 2 | 1 | 0 | 2 | 6 |
-| last60d | 2026-10-01 | 0 | 2 | 1 | 0 | 2 | 6 |
-| 90d | 2026-09-01 | 0 | 2 | 1 | 0 | 2 | 8 |
-| last180d | 2026-06-03 | 1 | 26 | 1 | 4 | 2 | 66 |
-| 360d | 2025-12-05 | 10 | 39 | 1 | 22 | 3 | 184 |
-| last720d | 2024-12-10 | 14 | 40 | 1 | 22 | 3 | 247 |
+| 30d | 2026-11-01 | 0 | 3 | 0 | 1 | 1 | 12 |
+| last60d | 2026-10-02 | 0 | 3 | 0 | 1 | 1 | 12 |
+| 90d | 2026-09-02 | 0 | 3 | 0 | 1 | 1 | 14 |
+| last180d | 2026-06-04 | 1 | 27 | 0 | 5 | 1 | 72 |
+| 360d | 2025-12-06 | 10 | 40 | 0 | 23 | 2 | 190 |
+| last720d | 2024-12-11 | 14 | 41 | 0 | 23 | 2 | 255 |
 
 ## Release 资产
 
@@ -70,6 +70,16 @@ x install jsongrep
 | [jsongrep-0.10.0-x86_64-unknown-linux-musl.tar.gz](https://github.com/micahkepe/jsongrep/releases/download/v0.10.0/jsongrep-0.10.0-x86_64-unknown-linux-musl.tar.gz) | 1.4 MiB | `native/linux/x64/musl` |
 | [jsongrep-0.10.0-x86_64-unknown-linux-musl.tar.gz.sha256](https://github.com/micahkepe/jsongrep/releases/download/v0.10.0/jsongrep-0.10.0-x86_64-unknown-linux-musl.tar.gz.sha256) | 115 B | `native/linux/x64/musl` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/jsongrep) 上共有 **14** 个发行版报告此项目。**10** 个 ✅ 已是最新上游版本，**3** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Homebrew | `0.10.0` | ✅ latest |
+| Nix unstable | `0.10.0` | ✅ latest |
+| openSUSE Tumbleweed | `0.9.0` | ⚠️ outdated |
+
 ## 改进这些数据
 
 jsongrep 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `jsongrep` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -79,4 +89,4 @@ jsongrep 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install)
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261130.yml` · 2026-11-30T09:54:04Z._
+_数据快照: `data/card/261201.yml` · 2026-12-01T16:27:41Z._

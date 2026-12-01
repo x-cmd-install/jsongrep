@@ -14,11 +14,11 @@ x install jsongrep
 
 ## Code insight
 
-Total: **8,039** lines of code across **31** files in the top 5 languages.
+Total: **8,606** lines of code across **31** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 6,693 | 773 | 816 | 17 |
+| Rust | 7,260 | 793 | 856 | 17 |
 | Css | 465 | 3 | 72 | 1 |
 | Tsx | 407 | 8 | 40 | 3 |
 | Toml | 169 | 178 | 28 | 9 |
@@ -33,7 +33,7 @@ Total: **8,039** lines of code across **31** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.10.0` (2026-08-28)
-- **Last commit**: 2026-11-30
+- **Last commit**: 2026-12-01
 - **Assets in release**: 10
 
 ## Popularity
@@ -42,18 +42,18 @@ Total: **8,039** lines of code across **31** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 14 · **Merged PRs**: 40 · **Open PRs**: 1 · **Closed issues**: 22 · **Open issues**: 3 · **Commits**: 247
+- **Releases**: 14 · **Merged PRs**: 41 · **Open PRs**: 0 · **Closed issues**: 23 · **Open issues**: 2 · **Commits**: 255
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 2 | 1 | 0 | 2 | 6 |
-| last60d | 2026-10-01 | 0 | 2 | 1 | 0 | 2 | 6 |
-| 90d | 2026-09-01 | 0 | 2 | 1 | 0 | 2 | 8 |
-| last180d | 2026-06-03 | 1 | 26 | 1 | 4 | 2 | 66 |
-| 360d | 2025-12-05 | 10 | 39 | 1 | 22 | 3 | 184 |
-| last720d | 2024-12-10 | 14 | 40 | 1 | 22 | 3 | 247 |
+| 30d | 2026-11-01 | 0 | 3 | 0 | 1 | 1 | 12 |
+| last60d | 2026-10-02 | 0 | 3 | 0 | 1 | 1 | 12 |
+| 90d | 2026-09-02 | 0 | 3 | 0 | 1 | 1 | 14 |
+| last180d | 2026-06-04 | 1 | 27 | 0 | 5 | 1 | 72 |
+| 360d | 2025-12-06 | 10 | 40 | 0 | 23 | 2 | 190 |
+| last720d | 2024-12-11 | 14 | 41 | 0 | 23 | 2 | 255 |
 
 ## Release assets
 
@@ -70,6 +70,16 @@ Total: **8,039** lines of code across **31** files in the top 5 languages.
 | [jsongrep-0.10.0-x86_64-unknown-linux-musl.tar.gz](https://github.com/micahkepe/jsongrep/releases/download/v0.10.0/jsongrep-0.10.0-x86_64-unknown-linux-musl.tar.gz) | 1.4 MiB | `native/linux/x64/musl` |
 | [jsongrep-0.10.0-x86_64-unknown-linux-musl.tar.gz.sha256](https://github.com/micahkepe/jsongrep/releases/download/v0.10.0/jsongrep-0.10.0-x86_64-unknown-linux-musl.tar.gz.sha256) | 115 B | `native/linux/x64/musl` |
 
+## Distribution status
+
+Reported by **14** distros on [repology.org](https://repology.org/project/jsongrep). **10** are ✅ on the latest upstream release, **3** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `0.10.0` | ✅ latest |
+| Nix unstable | `0.10.0` | ✅ latest |
+| openSUSE Tumbleweed | `0.9.0` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for jsongrep lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `jsongrep` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -79,4 +89,4 @@ Install metadata for jsongrep lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T09:54:03Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T16:27:40Z._
