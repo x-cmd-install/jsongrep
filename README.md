@@ -48,12 +48,12 @@ Total: **8,606** lines of code across **31** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 0 | 3 | 0 | 1 | 1 | 12 |
-| last60d | 2026-10-02 | 0 | 3 | 0 | 1 | 1 | 12 |
-| 90d | 2026-09-02 | 0 | 3 | 0 | 1 | 1 | 14 |
-| last180d | 2026-06-04 | 1 | 27 | 0 | 5 | 1 | 72 |
-| 360d | 2025-12-06 | 10 | 40 | 0 | 23 | 2 | 190 |
-| last720d | 2024-12-11 | 14 | 41 | 0 | 23 | 2 | 255 |
+| 30d | 2026-11-02 | 0 | 3 | 0 | 1 | 1 | 12 |
+| last60d | 2026-10-03 | 0 | 3 | 0 | 1 | 1 | 12 |
+| 90d | 2026-09-03 | 0 | 3 | 0 | 1 | 1 | 14 |
+| last180d | 2026-06-05 | 1 | 27 | 0 | 5 | 1 | 72 |
+| 360d | 2025-12-07 | 10 | 40 | 0 | 23 | 2 | 190 |
+| last720d | 2024-12-12 | 14 | 41 | 0 | 23 | 2 | 255 |
 
 ## Release assets
 
@@ -70,16 +70,6 @@ Total: **8,606** lines of code across **31** files in the top 5 languages.
 | [jsongrep-0.10.0-x86_64-unknown-linux-musl.tar.gz](https://github.com/micahkepe/jsongrep/releases/download/v0.10.0/jsongrep-0.10.0-x86_64-unknown-linux-musl.tar.gz) | 1.4 MiB | `native/linux/x64/musl` |
 | [jsongrep-0.10.0-x86_64-unknown-linux-musl.tar.gz.sha256](https://github.com/micahkepe/jsongrep/releases/download/v0.10.0/jsongrep-0.10.0-x86_64-unknown-linux-musl.tar.gz.sha256) | 115 B | `native/linux/x64/musl` |
 
-## Distribution status
-
-Reported by **14** distros on [repology.org](https://repology.org/project/jsongrep). **10** are ✅ on the latest upstream release, **3** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `0.10.0` | ✅ latest |
-| Nix unstable | `0.10.0` | ✅ latest |
-| openSUSE Tumbleweed | `0.9.0` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for jsongrep lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `jsongrep` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -89,4 +79,4 @@ Install metadata for jsongrep lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T16:27:40Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T21:40:50Z._
