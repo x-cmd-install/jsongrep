@@ -33,7 +33,7 @@ Total: **8,644** lines of code across **31** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.10.0` (2026-08-28)
-- **Last commit**: 2026-12-05
+- **Last commit**: 2026-12-06
 - **Assets in release**: 10
 
 ## Popularity
@@ -42,18 +42,18 @@ Total: **8,644** lines of code across **31** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 14 · **Merged PRs**: 42 · **Open PRs**: 1 · **Closed issues**: 23 · **Open issues**: 2 · **Commits**: 256
+- **Releases**: 14 · **Merged PRs**: 42 · **Open PRs**: 2 · **Closed issues**: 23 · **Open issues**: 2 · **Commits**: 257
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 0 | 4 | 1 | 1 | 1 | 13 |
-| last60d | 2026-10-07 | 0 | 4 | 1 | 1 | 1 | 13 |
-| 90d | 2026-09-07 | 0 | 4 | 1 | 1 | 1 | 13 |
-| last180d | 2026-06-09 | 1 | 28 | 1 | 5 | 1 | 72 |
-| 360d | 2025-12-11 | 10 | 41 | 1 | 23 | 2 | 191 |
-| last720d | 2024-12-16 | 14 | 42 | 1 | 23 | 2 | 256 |
+| 30d | 2026-11-08 | 0 | 4 | 2 | 1 | 1 | 14 |
+| last60d | 2026-10-09 | 0 | 4 | 2 | 1 | 1 | 14 |
+| 90d | 2026-09-09 | 0 | 4 | 2 | 1 | 1 | 14 |
+| last180d | 2026-06-11 | 1 | 28 | 2 | 5 | 1 | 73 |
+| 360d | 2025-12-13 | 10 | 41 | 2 | 23 | 2 | 192 |
+| last720d | 2024-12-18 | 14 | 42 | 2 | 23 | 2 | 257 |
 
 ## Release assets
 
@@ -79,4 +79,4 @@ Install metadata for jsongrep lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T07:44:17Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T12:33:27Z._
