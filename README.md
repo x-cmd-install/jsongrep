@@ -14,14 +14,14 @@ x install jsongrep
 
 ## Code insight
 
-Total: **8,644** lines of code across **31** files in the top 5 languages.
+Total: **8,758** lines of code across **36** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 7,298 | 793 | 859 | 17 |
+| Rust | 7,393 | 759 | 886 | 22 |
 | Css | 465 | 3 | 72 | 1 |
 | Tsx | 407 | 8 | 40 | 3 |
-| Toml | 169 | 178 | 28 | 9 |
+| Toml | 188 | 181 | 30 | 9 |
 | Nix | 86 | 0 | 12 | 1 |
 
 ## Source
@@ -33,7 +33,7 @@ Total: **8,644** lines of code across **31** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.10.0` (2026-08-28)
-- **Last commit**: 2026-12-06
+- **Last commit**: 2026-12-13
 - **Assets in release**: 10
 
 ## Popularity
@@ -42,18 +42,18 @@ Total: **8,644** lines of code across **31** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 14 · **Merged PRs**: 42 · **Open PRs**: 2 · **Closed issues**: 23 · **Open issues**: 2 · **Commits**: 257
+- **Releases**: 14 · **Merged PRs**: 47 · **Open PRs**: 1 · **Closed issues**: 23 · **Open issues**: 2 · **Commits**: 281
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 0 | 4 | 2 | 1 | 1 | 14 |
-| last60d | 2026-10-13 | 0 | 4 | 2 | 1 | 1 | 14 |
-| 90d | 2026-09-13 | 0 | 4 | 2 | 1 | 1 | 14 |
-| last180d | 2026-06-15 | 1 | 28 | 2 | 5 | 1 | 73 |
-| 360d | 2025-12-17 | 10 | 41 | 2 | 23 | 2 | 192 |
-| last720d | 2024-12-22 | 14 | 42 | 2 | 23 | 2 | 257 |
+| 30d | 2026-11-13 | 0 | 9 | 1 | 1 | 1 | 38 |
+| last60d | 2026-10-14 | 0 | 9 | 1 | 1 | 1 | 38 |
+| 90d | 2026-09-14 | 0 | 9 | 1 | 1 | 1 | 38 |
+| last180d | 2026-06-16 | 1 | 33 | 1 | 5 | 1 | 97 |
+| 360d | 2025-12-18 | 10 | 46 | 1 | 23 | 2 | 216 |
+| last720d | 2024-12-23 | 14 | 47 | 1 | 23 | 2 | 281 |
 
 ## Release assets
 
@@ -79,4 +79,4 @@ Install metadata for jsongrep lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T15:39:15Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T14:09:09Z._
