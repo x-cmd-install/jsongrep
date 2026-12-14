@@ -14,14 +14,14 @@ x install jsongrep
 
 ## 代码洞察
 
-合计: **8,758** 行代码（覆盖前 5 种语言、共 **36** 个文件）。
+合计: **8,760** 行代码（覆盖前 5 种语言、共 **36** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
 | Rust | 7,393 | 759 | 886 | 22 |
 | Css | 465 | 3 | 72 | 1 |
 | Tsx | 407 | 8 | 40 | 3 |
-| Toml | 188 | 181 | 30 | 9 |
+| Toml | 190 | 181 | 30 | 9 |
 | Nix | 86 | 0 | 12 | 1 |
 
 ## 源代码
@@ -32,43 +32,43 @@ x install jsongrep
 
 ## 发布
 
-- **最新版本**: `v0.10.0` (2026-08-28)
+- **最新版本**: `v0.11.0` (2026-12-13)
 - **最近提交**: 2026-12-13
 - **Release 含资产**: 10 个
 
 ## 流行度
 
-- **Star**: 678 · **Fork**: 14 · **开放 issue**: 25 · **贡献者**: 7
+- **Star**: 678 · **Fork**: 15 · **开放 issue**: 25 · **贡献者**: 7
 
 ## 累计统计
 
-- **发布数**: 14 · **已合并 PR**: 47 · **开放 PR**: 1 · **已关闭 issue**: 23 · **开放 issue**: 2 · **提交数**: 281
+- **发布数**: 15 · **已合并 PR**: 47 · **开放 PR**: 1 · **已关闭 issue**: 23 · **开放 issue**: 2 · **提交数**: 283
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 0 | 9 | 1 | 1 | 1 | 38 |
-| last60d | 2026-10-14 | 0 | 9 | 1 | 1 | 1 | 38 |
-| 90d | 2026-09-14 | 0 | 9 | 1 | 1 | 1 | 38 |
-| last180d | 2026-06-16 | 1 | 33 | 1 | 5 | 1 | 97 |
-| 360d | 2025-12-18 | 10 | 46 | 1 | 23 | 2 | 216 |
-| last720d | 2024-12-23 | 14 | 47 | 1 | 23 | 2 | 281 |
+| 30d | 2026-11-14 | 1 | 9 | 1 | 1 | 1 | 40 |
+| last60d | 2026-10-15 | 1 | 9 | 1 | 1 | 1 | 40 |
+| 90d | 2026-09-15 | 1 | 9 | 1 | 1 | 1 | 40 |
+| last180d | 2026-06-17 | 2 | 33 | 1 | 5 | 1 | 99 |
+| 360d | 2025-12-19 | 11 | 46 | 1 | 23 | 2 | 218 |
+| last720d | 2024-12-24 | 15 | 47 | 1 | 23 | 2 | 283 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [jsongrep-0.10.0-aarch64-apple-darwin.tar.gz](https://github.com/micahkepe/jsongrep/releases/download/v0.10.0/jsongrep-0.10.0-aarch64-apple-darwin.tar.gz) | 1.2 MiB | `native/darwin/arm64` |
-| [jsongrep-0.10.0-aarch64-apple-darwin.tar.gz.sha256](https://github.com/micahkepe/jsongrep/releases/download/v0.10.0/jsongrep-0.10.0-aarch64-apple-darwin.tar.gz.sha256) | 110 B | `native/darwin/arm64` |
-| [jsongrep-0.10.0-aarch64-unknown-linux-musl.tar.gz](https://github.com/micahkepe/jsongrep/releases/download/v0.10.0/jsongrep-0.10.0-aarch64-unknown-linux-musl.tar.gz) | 1.3 MiB | `native/linux/arm64/musl` |
-| [jsongrep-0.10.0-aarch64-unknown-linux-musl.tar.gz.sha256](https://github.com/micahkepe/jsongrep/releases/download/v0.10.0/jsongrep-0.10.0-aarch64-unknown-linux-musl.tar.gz.sha256) | 116 B | `native/linux/arm64/musl` |
-| [jsongrep-0.10.0-x86_64-apple-darwin.tar.gz](https://github.com/micahkepe/jsongrep/releases/download/v0.10.0/jsongrep-0.10.0-x86_64-apple-darwin.tar.gz) | 1.3 MiB | `native/darwin/x64` |
-| [jsongrep-0.10.0-x86_64-apple-darwin.tar.gz.sha256](https://github.com/micahkepe/jsongrep/releases/download/v0.10.0/jsongrep-0.10.0-x86_64-apple-darwin.tar.gz.sha256) | 109 B | `native/darwin/x64` |
-| [jsongrep-0.10.0-x86_64-pc-windows-msvc.zip](https://github.com/micahkepe/jsongrep/releases/download/v0.10.0/jsongrep-0.10.0-x86_64-pc-windows-msvc.zip) | 1.3 MiB | `native/win/x64` |
-| [jsongrep-0.10.0-x86_64-pc-windows-msvc.zip.sha256](https://github.com/micahkepe/jsongrep/releases/download/v0.10.0/jsongrep-0.10.0-x86_64-pc-windows-msvc.zip.sha256) | 179 B | `native/win/x64` |
-| [jsongrep-0.10.0-x86_64-unknown-linux-musl.tar.gz](https://github.com/micahkepe/jsongrep/releases/download/v0.10.0/jsongrep-0.10.0-x86_64-unknown-linux-musl.tar.gz) | 1.4 MiB | `native/linux/x64/musl` |
-| [jsongrep-0.10.0-x86_64-unknown-linux-musl.tar.gz.sha256](https://github.com/micahkepe/jsongrep/releases/download/v0.10.0/jsongrep-0.10.0-x86_64-unknown-linux-musl.tar.gz.sha256) | 115 B | `native/linux/x64/musl` |
+| [jsongrep-0.11.0-aarch64-apple-darwin.tar.gz](https://github.com/micahkepe/jsongrep/releases/download/v0.11.0/jsongrep-0.11.0-aarch64-apple-darwin.tar.gz) | 1.2 MiB | `native/darwin/arm64` |
+| [jsongrep-0.11.0-aarch64-apple-darwin.tar.gz.sha256](https://github.com/micahkepe/jsongrep/releases/download/v0.11.0/jsongrep-0.11.0-aarch64-apple-darwin.tar.gz.sha256) | 110 B | `native/darwin/arm64` |
+| [jsongrep-0.11.0-aarch64-unknown-linux-musl.tar.gz](https://github.com/micahkepe/jsongrep/releases/download/v0.11.0/jsongrep-0.11.0-aarch64-unknown-linux-musl.tar.gz) | 1.3 MiB | `native/linux/arm64/musl` |
+| [jsongrep-0.11.0-aarch64-unknown-linux-musl.tar.gz.sha256](https://github.com/micahkepe/jsongrep/releases/download/v0.11.0/jsongrep-0.11.0-aarch64-unknown-linux-musl.tar.gz.sha256) | 116 B | `native/linux/arm64/musl` |
+| [jsongrep-0.11.0-x86_64-apple-darwin.tar.gz](https://github.com/micahkepe/jsongrep/releases/download/v0.11.0/jsongrep-0.11.0-x86_64-apple-darwin.tar.gz) | 1.3 MiB | `native/darwin/x64` |
+| [jsongrep-0.11.0-x86_64-apple-darwin.tar.gz.sha256](https://github.com/micahkepe/jsongrep/releases/download/v0.11.0/jsongrep-0.11.0-x86_64-apple-darwin.tar.gz.sha256) | 109 B | `native/darwin/x64` |
+| [jsongrep-0.11.0-x86_64-pc-windows-msvc.zip](https://github.com/micahkepe/jsongrep/releases/download/v0.11.0/jsongrep-0.11.0-x86_64-pc-windows-msvc.zip) | 1.3 MiB | `native/win/x64` |
+| [jsongrep-0.11.0-x86_64-pc-windows-msvc.zip.sha256](https://github.com/micahkepe/jsongrep/releases/download/v0.11.0/jsongrep-0.11.0-x86_64-pc-windows-msvc.zip.sha256) | 179 B | `native/win/x64` |
+| [jsongrep-0.11.0-x86_64-unknown-linux-musl.tar.gz](https://github.com/micahkepe/jsongrep/releases/download/v0.11.0/jsongrep-0.11.0-x86_64-unknown-linux-musl.tar.gz) | 1.4 MiB | `native/linux/x64/musl` |
+| [jsongrep-0.11.0-x86_64-unknown-linux-musl.tar.gz.sha256](https://github.com/micahkepe/jsongrep/releases/download/v0.11.0/jsongrep-0.11.0-x86_64-unknown-linux-musl.tar.gz.sha256) | 115 B | `native/linux/x64/musl` |
 
 ## 改进这些数据
 
@@ -79,4 +79,4 @@ jsongrep 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install)
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261213.yml` · 2026-12-13T14:09:10Z._
+_数据快照: `data/card/261214.yml` · 2026-12-14T15:00:27Z._
