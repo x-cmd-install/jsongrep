@@ -6,7 +6,7 @@
   visiblename: jsongrep
   version: 0.10.0
   origversion: 0.10.0-alt1
-  status: newest
+  status: outdated
   summary: A path query language for JSON, YAML, TOML, and other serialization formats
   maintainers:
     - smasher@altlinux.org
@@ -20,7 +20,7 @@
   visiblename: jsongrep
   version: 0.10.0
   origversion: 0.10.0-1
-  status: newest
+  status: outdated
   summary: CLI tool for fast querying of JSON documents using regular path expressions
   maintainers:
     - npreining@aur
@@ -30,8 +30,8 @@
   srcname: jsongrep-bin
   binname: jsongrep-bin
   visiblename: jsongrep-bin
-  version: 0.10.0
-  origversion: 0.10.0-1
+  version: 0.11.0
+  origversion: 0.11.0-1
   status: newest
   summary: A JSONPath-inspired query language over JSON documents
   maintainers:
@@ -41,7 +41,7 @@
 - repo: crates_io
   srcname: jsongrep
   visiblename: jsongrep
-  version: 0.10.0
+  version: 0.11.0
   origversion: null
   status: newest
   summary: JSONPath-inspired query language for JSON, YAML, TOML, and other serialization formats
@@ -50,8 +50,8 @@
   binname: jsongrep
   visiblename: textproc/jsongrep
   version: 0.10.0
-  origversion: 0.10.0_2
-  status: newest
+  origversion: 0.10.0_3
+  status: outdated
   summary: Query language over JSON documents
   maintainers:
     - yuri@freebsd.org
@@ -60,7 +60,7 @@
 - repo: homebrew
   srcname: jsongrep
   visiblename: jsongrep
-  version: 0.10.0
+  version: 0.11.0
   origversion: null
   status: newest
   summary: Query tool for JSON, YAML, TOML, and other structured formats
@@ -87,7 +87,7 @@
   visiblename: jsongrep
   version: 0.10.0
   origversion: null
-  status: newest
+  status: outdated
   summary: JSONPath-inspired query language
   maintainers:
     - yiyu@yiyuzhou.io
@@ -98,7 +98,7 @@
   visiblename: jsongrep
   version: 0.10.0
   origversion: null
-  status: newest
+  status: outdated
   summary: JSONPath-inspired query language
   maintainers:
     - yiyu@yiyuzhou.io
@@ -141,7 +141,7 @@
   visiblename: textproc/jsongrep
   version: 0.10.0
   origversion: null
-  status: newest
+  status: outdated
   summary: Path query language over JSON documents
   maintainers:
     - pkgsrc-users@netbsd.org
@@ -153,7 +153,7 @@
   visiblename: textproc/jsongrep
   version: 0.10.0
   origversion: null
-  status: newest
+  status: outdated
   summary: Path query language over JSON documents
   maintainers:
     - pkgsrc-users@netbsd.org
@@ -163,7 +163,7 @@
   subrepo: main
   binname: jsongrep
   visiblename: jsongrep
-  version: 0.10.0
+  version: 0.11.0
   origversion: null
   status: newest
   licenses:
