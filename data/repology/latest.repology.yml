@@ -49,9 +49,9 @@
   srcname: textproc/jsongrep
   binname: jsongrep
   visiblename: textproc/jsongrep
-  version: 0.10.0
-  origversion: 0.10.0_3
-  status: outdated
+  version: 0.11.0
+  origversion: null
+  status: newest
   summary: Query language over JSON documents
   maintainers:
     - yuri@freebsd.org
@@ -116,7 +116,7 @@
     - jsongrep-zsh-completion
   visiblename: jsongrep
   version: 0.9.0
-  origversion: 0.9.0-1.4
+  origversion: 0.9.0-1.5
   status: outdated
   summary: CLI for fast querying of JSON, YAML, TOML, JSONL, CBOR, and MessagePack documents
   licenses:
