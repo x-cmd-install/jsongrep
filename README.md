@@ -48,12 +48,12 @@ Total: **8,760** lines of code across **36** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 1 | 8 | 1 | 0 | 0 | 35 |
-| last60d | 2026-10-23 | 1 | 9 | 1 | 1 | 1 | 40 |
-| 90d | 2026-09-23 | 1 | 9 | 1 | 1 | 1 | 40 |
-| last180d | 2026-06-25 | 2 | 33 | 1 | 5 | 1 | 99 |
-| 360d | 2025-12-27 | 11 | 46 | 1 | 23 | 2 | 218 |
-| last720d | 2025-01-01 | 15 | 47 | 1 | 23 | 2 | 283 |
+| 30d | 2026-11-23 | 1 | 7 | 1 | 0 | 0 | 35 |
+| last60d | 2026-10-24 | 1 | 9 | 1 | 1 | 1 | 40 |
+| 90d | 2026-09-24 | 1 | 9 | 1 | 1 | 1 | 40 |
+| last180d | 2026-06-26 | 2 | 33 | 1 | 5 | 1 | 99 |
+| 360d | 2025-12-28 | 11 | 46 | 1 | 23 | 2 | 218 |
+| last720d | 2025-01-02 | 15 | 47 | 1 | 23 | 2 | 283 |
 
 ## Release assets
 
@@ -79,4 +79,4 @@ Install metadata for jsongrep lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T06:43:59Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T06:03:49Z._
