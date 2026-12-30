@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 1349918,
       "digest": "sha256:3f25e577f8b94820d50a1522c7a4b7af6a3509722137e05579e262072dbf5f70",
-      "download_count": 586,
+      "download_count": 639,
       "created_at": "2026-12-13T14:38:53Z",
       "updated_at": "2026-12-13T14:38:53Z",
       "browser_download_url": "https://github.com/micahkepe/jsongrep/releases/download/v0.11.0/jsongrep-0.11.0-x86_64-pc-windows-msvc.zip"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 179,
       "digest": "sha256:77152dc3cd6287366c46522c635314273b42c9e84ebff2075232eb42ccf45df0",
-      "download_count": 30,
+      "download_count": 31,
       "created_at": "2026-12-13T14:38:53Z",
       "updated_at": "2026-12-13T14:38:53Z",
       "browser_download_url": "https://github.com/micahkepe/jsongrep/releases/download/v0.11.0/jsongrep-0.11.0-x86_64-pc-windows-msvc.zip.sha256"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 1458744,
       "digest": "sha256:ba3e101db2cad519802c82238aaa6293bf3c8122ac759cf64c9841effbf4edde",
-      "download_count": 432,
+      "download_count": 470,
       "created_at": "2026-12-13T14:38:07Z",
       "updated_at": "2026-12-13T14:38:08Z",
       "browser_download_url": "https://github.com/micahkepe/jsongrep/releases/download/v0.11.0/jsongrep-0.11.0-x86_64-unknown-linux-musl.tar.gz"
